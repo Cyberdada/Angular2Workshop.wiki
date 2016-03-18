@@ -8,7 +8,7 @@ The official angular 2 site
 
 A styleguide for people that do not have any style
 
-[https://github.com/mgechev/angular2-style-guide#forms](https://github.com/mgechev/angular2-style-guide#forms)
+[https://github.com/mgechev/angular2-style-guide](https://github.com/mgechev/angular2-style-guide)
 
 Cristoffer Norings site - Angular 2 basics: 
 
