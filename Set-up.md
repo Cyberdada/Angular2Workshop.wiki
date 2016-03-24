@@ -10,10 +10,11 @@
 
 ## Installation
 
-Install nodejs -Latest and greates
+
+Install nodejs -Latest and greatest. We will not be using Node itself, but we will be using its exellent package manager, npm.
 
 [https://nodejs.org/en/](https://nodejs.org/en/)  
-(needed for the package manager) 
+ 
 
 
 Download project to local drive
