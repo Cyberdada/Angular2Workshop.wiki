@@ -22,17 +22,20 @@ type
 
 `npm install`
 
-now the package manager will chew through package.json
+The package manager will now chew through the file called package.json, It has all the dependencies you need.
 If there are any problems, a proxy setting is probably needed.
+
 
 After this you should have a Typescript compiler installed. 
 Let's try it out and verify...
 
 `tsc -v`
+
 should give you 
 Version 1.8.9 
+
 if not, type 
-where tsc
+`where tsc`
 
 It seems that every installation of tsc adds a line to the Path system variable and if you have installed it previously you could have another installation lurking. If so, you need to edit the path so it' pointing to the tsc compiler you just installed, it should be in %user%\AppData\Roaming (on windows.)  
 
