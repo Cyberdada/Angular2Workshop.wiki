@@ -42,25 +42,6 @@ It seems that every installation of tsc adds a line to the Path system variable 
 
 
 
-
-**tsd** package manager
-
-1) Install **tsd**
-
-	npm install -g tsd@^0.6.0
-
-2) Install type definitions
-
-	tsd install angular2 es6-promise rx rx-lite
-3) create **app.ts** and **index.html**
-
-4) install typescript
-
-	npm install -g typescript@^1.5.0-beta
-5) compile typescript to es5
-
-	tsc.cmd --watch -m commonjs -t es5 --emitDecoratorMetadata --experimentalDecorators app.ts
-
 ## Your first app
 app.ts
 
