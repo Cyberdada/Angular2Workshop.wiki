@@ -10,7 +10,33 @@
 
 ## Installation
 
-Fetch type definitions for compiler and editor
+Install nodejs -Latest and greates
+[https://nodejs.org/en/](https://nodejs.org/en/)  
+(needed for the package manager) 
+
+
+Download project to local drive
+open up a cmd window 
+type 
+
+`npm install`
+
+now the package manager will chew through package.json
+If there are any problems, a proxy setting is probably needed.
+
+After this you should have a Typescript compiler installed. 
+Let's try it out and verify...
+
+`tsc -v`
+should give you 
+Version 1.8.9 
+if not, type 
+where tsc
+
+It seems that every installation of tsc adds a line to the Path system variable and if you have installed it previously you could have another installation lurking. If so, you need to edit the path so it' pointing to the tsc compiler you just installed, it should be in %user%\AppData\Roaming (on windows.)  
+
+
+
 
 **tsd** package manager
 
