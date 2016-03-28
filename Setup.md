@@ -11,7 +11,7 @@
 ## Installation
 
 
-Install nodejs -Latest and greatest. We will not be using Node itself, but we will be using its exellent package manager, npm.
+Install nodejs -Latest and greatest. We will not be using Node itself, but we will be using its excellent package manager, npm.
 
 [https://nodejs.org/en/](https://nodejs.org/en/)  
  
