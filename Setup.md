@@ -16,8 +16,8 @@ Install nodejs -Latest and greatest. We will not be using Node itself, but we wi
 [https://nodejs.org/en/](https://nodejs.org/en/)  
  
 
-
-Download project to local drive
+[Clone repository](https://help.github.com/articles/cloning-a-repository/)
+ 
 open up a cmd window 
 type 
 
