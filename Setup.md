@@ -1,5 +1,9 @@
 # Angular 2
 
+![](https://angular.io/resources/images/devguide/architecture/overview2.png)
+
+[https://angular.io/docs/ts/latest/guide/architecture.html](https://angular.io/docs/ts/latest/guide/architecture.html)
+
 # WHY ? 
 
 # Some history
