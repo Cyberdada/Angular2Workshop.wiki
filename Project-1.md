@@ -1,10 +1,11 @@
 * Input
-* Output - EventEmitter
+* Output
 * OnInit
 
 * Component 
 * Metadata
 
-*Application Composition
+* Application 
+* Composition
 
 
