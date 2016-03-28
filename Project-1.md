@@ -1,11 +1,13 @@
 * Input
 * Output
-* OnInit
 
-* Component 
-* Metadata
+Lifecycle Hooks, (just)
+* OnInit  
 
-* Application 
-* Composition
+* Component
+* Metadata  
+
+* Application
+* Composition  
 
 
