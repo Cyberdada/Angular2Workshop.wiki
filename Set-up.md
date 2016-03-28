@@ -41,6 +41,12 @@ if not, type
 It seems that every installation of tsc adds a line to the Path system variable and if you have installed it previously you could have another installation lurking. If so, you need to edit the path so it' pointing to the tsc compiler you just installed, it should be in %user%\AppData\Roaming (on windows.)  
 
 
+##Visual Studio Code tips
+Ctrl + P to quickly switch between files
+hide js files.
+
+ For TypeScript, you can exclude generated JavaScript for TypeScript files with: "**/*.js": {"when": "$(basename).ts"}.
+
 
 ## Your first app
 app.ts
