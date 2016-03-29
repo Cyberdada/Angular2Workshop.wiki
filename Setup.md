@@ -4,6 +4,19 @@
 
 [https://angular.io/docs/ts/latest/guide/architecture.html](https://angular.io/docs/ts/latest/guide/architecture.html)
 
+* Module
+* Component
+* Template
+* Metadata
+* Data Binding
+* Directive
+
+
+
+* Service
+* Dependency Injection
+* Routing
+
 # WHY ? 
 
 # Some history
