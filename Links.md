@@ -20,9 +20,10 @@ The Api Preview is also a good quick ref
 <https://angular.io/docs/ts/latest/api/>
 
 ***
-### [Angular 2 Changelog](https://github.com/angular/angular/blob/master/CHANGELOG.md)  
+### [Angular 2 on Github](https://github.com/angular/angular)
 
-Things move fast in the Angular 2 world, the changelog is a good bookmark
+Things move fast in the Angular 2 world, the changelog is a good bookmark.
+[Angular 2 Changelog](https://github.com/angular/angular/blob/master/CHANGELOG.md)  
 
 
 
