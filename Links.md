@@ -5,7 +5,7 @@ Psst, tip from the Coach
 
 ### [angular.io](http://angular.io)
 
-The official angular 2 site 
+The official angular 2 site.
 
 
 
