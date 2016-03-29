@@ -1,6 +1,7 @@
 ## Some links worth exploring
 
-Psst, tip from the Coach... --> When browsing Angular 2 related material, always check out the dates, much of what was written in 2015 is obsolete.
+Psst, tip from the Coach  
+   When browsing Angular 2 related material, always check out the dates, much of what was written in 2015 is obsolete.
 
 ### [angular.io](http://angular.io)
 
@@ -36,14 +37,13 @@ A styleguide for people that do not have any style.
  
 An Example app heavily used on angular.io 
 
+***
 
-###  Cristoffer Norings site 
+###  [Cristoffer Norings site] (http://softchris.github.io/)
 
-Angular 2 basics: 
-[http://softchris.github.io/angular/2016/03/06/angular2-basics](http://softchris.github.io/angular/2016/03/06/angular2-basics)
+[Angular 2 basics](http://softchris.github.io/angular/2016/03/06/angular2-basics)
 
-Angular 2 routing:
-[http://softchris.github.io/angular2/2016/03/13/angular2-routing-data](http://softchris.github.io/angular2/2016/03/13/angular2-routing-data)
+[Angular 2 routing](http://softchris.github.io/angular2/2016/03/13/angular2-routing-data)
 
 *** 
 
