@@ -6,6 +6,10 @@ The official angular 2 site
 
 [http://angular.io](http://angular.io)
 
+Things move fast in the Angular 2 world, the changelog is a good bookmark
+
+[Angular 2 Changelog](https://github.com/angular/angular/blob/master/CHANGELOG.md)
+
 A styleguide for people that do not have any style
 
 [https://github.com/mgechev/angular2-style-guide](https://github.com/mgechev/angular2-style-guide)
