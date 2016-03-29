@@ -51,6 +51,10 @@ hide js files.
 
  For TypeScript, you can exclude generated JavaScript for TypeScript files with: "**/*.js": {"when": "$(basename).ts"}.
 
+## Angular cli
+[angular cli](https://github.com/angular/angular-cli#usage)
+
+In my opinion the hardest thing in Angular 2 is setting up the environment. Of course there is a tool for that, called Angular Command Line Interface aka Angular CLI. It's currently in pre alpha, and for now personally I find it easier to scaffold my own code. You should check it out though. 
 
 ## Your first app
 app.ts
