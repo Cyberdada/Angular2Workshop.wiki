@@ -1,4 +1,4 @@
-# Welcome to the Angular 2 Workshop, get used to the future now!
+# Welcome to the Angular 2 Workshop - get used to the future now!
 
 "Angular 2.0. It is essentially a re-imagining of AngularJS for the **modern** web"
 
