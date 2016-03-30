@@ -40,6 +40,19 @@ An Example app heavily used on angular.io
 
 ***
 
+
+###  [Barbarian meets coding] (http://www.barbarianmeetscoding.com/)
+
+This guy... 
+
+I wonder when he sleeps, if at all. Excellent getting started blog for Angular 2
+
+he also has this github repo for ngStockholmm with an example project
+
+<https://github.com/Vintharas/ngstockholm-angular2-workshop/blob/master/app/app.component.ts>
+
+*** 
+
 ###  [Cristoffer Norings site] (http://softchris.github.io/)
 
 [Angular 2 basics](http://softchris.github.io/angular/2016/03/06/angular2-basics)
@@ -47,6 +60,7 @@ An Example app heavily used on angular.io
 [Angular 2 routing](http://softchris.github.io/angular2/2016/03/13/angular2-routing-data)
 
 *** 
+
 
 The REST api we are going to use if we manage that far... : 
 
