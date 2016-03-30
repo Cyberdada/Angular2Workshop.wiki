@@ -47,7 +47,7 @@ This guy...
 
 I wonder when he sleeps, if at all. Excellent getting started blog for Angular 2
 
-he also has this github repo for ngStockholmm with an example project
+He also has this github repo for ngstockholm with an example project
 
 <https://github.com/Vintharas/ngstockholm-angular2-workshop/blob/master/app/app.component.ts>
 
