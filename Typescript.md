@@ -1,3 +1,6 @@
+"The reason I would use a transpiler today is if and only if it lets me experience the future now."  
+The future of Javascript (S3, EP3) 
+
 TypeScript related stuff that is good to know. 
 
 <http://www.typescriptlang.org/docs/tutorial.html>
