@@ -1,5 +1,7 @@
 TypeScript related stuff that is good to know. 
 
+<http://www.typescriptlang.org/docs/tutorial.html>
+
 \+Some acronyms spelled out
 
 Javascript = Ecmascript
@@ -19,4 +21,5 @@ ESNext = Ecmascript 7
 Typescript is a superset of Ecmascript 6 aligned to Ecmascript 7 
 
 All valid Ecmascript 5 is also valid Typescript.
+
 
