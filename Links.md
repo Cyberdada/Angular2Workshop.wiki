@@ -57,10 +57,9 @@ He also has this github repo for ngstockholm with an example project
 
 [Angular 2 basics](http://softchris.github.io/angular/2016/03/06/angular2-basics)
 
-[Angular 2 routing](http://softchris.github.io/angular2/2016/03/13/angular2-routing-data)
+[Angular 2 routing](http://softchris.github.io/angular/2016/03/13/angular2-routing-data)
 
 *** 
-
 
 The REST api we are going to use if we manage that far... : 
 
