@@ -69,3 +69,6 @@ Matt from Earth
 
 JSON FKTW Tell him you only do MEDEA! :8ball: 
 
+
+***
+Bonus Round - The code in the login component is doing all kinds of freeform validations. Change it so uses Model Driven Forms. 
