@@ -90,6 +90,43 @@ app.html
 ```
 The app component is called the root component, the entry for your application. It's bootstrapped in main.ts
 
+
+To get this running you need a webserver, 
+lets install lite-server via npm 
+
+```
+npm install lite-server -g  
+```
+
+open the directory where you saved app.html
+type 
+```
+lite-server
+```
+If all goes well a web browser opens up after a while.  
+It's serving on port 3000   
+and its saying: 
+```
+Cannot GET /
+```
+
+Cool ? 
+Nope. Ok add to the path, make it look like this:   
+```
+http://localhost:3000/app.html
+```
+
+Awesomeness! You will notice that the page says connected to browser sync, which means that any time you change the HTML the file will reload. (I am old school, so I always press F5 a couple of times too, just in case...)  
+To reach Nirvana we would like it to reload when we change the code :) We are getting close.
+
+These little applications are compiled via a Typescript compiler 
+referenced in the html:  
+
+<script src="https://npmcdn.com/typescript@1.8.9/lib/typescript.js"></script>
+
+This is ok for a small app, but for the big application we are going to build we want everything installed locally, 
+so that we can reach Nivea.  
+
 ## Second app, a litle array never hurt anyone  
 
 Edit **app.ts**
@@ -131,41 +168,6 @@ Whats new here is the for loop starts with
 \#ix is set to the index of the loop.  
 
 
-To get this running you need a webserver, 
-lets install lite-server via npm 
-
-```
-npm install lite-server -g  
-```
-
-open the directory where you saved app.html
-type 
-```
-lite-server
-```
-If all goes well a web browser opens up after a while.  
-It's serving on port 3000   
-and its saying: 
-```
-Cannot GET /
-```
-
-Cool ? 
-Nope. Ok add to the path, make it look like this:   
-```
-http://localhost:3000/app.html
-```
-
-Awesomeness! You will notice that the page says connected to browser sync, which means that any time you change the HTML the file will reload. (I am old school, so I always press F5 a couple of times too, just in case...)  
-To reach Nirvana we would like it to reload when we change the code :) We are getting close.
-
-These little applications are compiled via a Typescript compiler 
-referenced in the html:  
-
-<script src="https://npmcdn.com/typescript@1.8.9/lib/typescript.js"></script>
-
-This is ok for a small app, but for the big application we are going to build we want everything installed locally, 
-so that we can reach Nivea.
 
 ##Clone the Repo and get it on
 
