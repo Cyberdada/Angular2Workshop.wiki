@@ -1,20 +1,23 @@
 Yowsa. 
 
 Thanks for the HangMan hack. I talked to my Son about it over lunch, and he wasn't that impressed...
-So I asked him for advice, and he started mumbling on about adventures and ecafés and dungeons and fantasy books... When will he ever grow up? 
-Anyways,  I did some digging of my own, and found a webpage all about something they call adventure games. I think that is the direction we should be heading towards. I talked to a friend of Jimmie Duct Tape, goes by the name of Matt from Earth. He says he's going to give you an IPA later today, but that you were to build a new component, a form for the Adventure game.  He sent me some specs. 
+So I asked him for advice, and he started mumbling on about adventures and ecafés and dungeons and fantasy books yada yada yada.
+Anyways,  I did some digging of my own, and found a webpage all about something they call adventure games. I think that is the direction we should be heading towards. Im thinking like MineCraft, but more basic! A text adventure where everyone can create their one rooms, how cool is that? I talked to a friend of Jimmie Duct Tape, goes by the name of Matt from Earth. He says he's going to give you an IPA later today, but that you were to build a new component, a form for the Adventure game.  He sent me some specs. 
 
-
-Hi, this the json for a room. Tell him to begin with a form that posts that json.
+```Basic
+Hi, this the JSON for a room. Tell him to begin with a form that posts that json.
 I haven't done any validation on the server yet, (it's on my list, I will probably get to it next week.) 
-So I need him to do it on the client side. 
+So I need him to do all validation on the client side. 
 for now, hard coded dungeonId to 56ec088f68057ee424aed1db
-name and description are required, 
-an async validation of the uniqueness of the name would be nice, can he fake that
-with a service call that saves to local storage? 
+name and description are required,
+the image url is not required, but it should be valid http, bonus if he can check that the suffix is correct
+ (jpeg, gif or png I guess.)  
+An async validation of the uniqueness of the name would be nice,
+can he fake that with a service call that saves to local storage? 
 All rooms should have at least one exit.  Type should be one of indoors/outdoors/under water/in space / other
 the code does not have to bother with the actions for now. 
-
+I read a bit about this new Angular 2 stuff, looks cool, tell him to go with Model Driven Forms 
+```
 
 
 ```javascript
@@ -52,3 +55,7 @@ the code does not have to bother with the actions for now.
      ];
 
 ```javascript
+
+
+JSON FKTW Tell him you only do MEDEA!
+
