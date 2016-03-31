@@ -18,3 +18,5 @@ built in directives such as
 *ngClass
 
 Ok lets open up the project 
+
+![Project1 - Overview](http://cyberdada.com/images/Project1.png)
