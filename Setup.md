@@ -173,5 +173,5 @@ Whats new here is the for loop starts with
 2) to loop the items you type
 **#name** **of** avengers
 
-#name is an inline variable 
+\#name is an inline variable 
 
