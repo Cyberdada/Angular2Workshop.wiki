@@ -22,8 +22,7 @@ This should get you familiarised with
 * Input
 * Output
 
-Lifecycle Hooks, (just)
-* OnInit  
+Lifecycle Hooks, (well actually just one hook :) OnInit  
 
 * Component
 * Metadata  
