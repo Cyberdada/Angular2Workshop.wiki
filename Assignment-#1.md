@@ -45,3 +45,6 @@ built in directives such as
 Ok lets open up the project 
 
 
+Bonus round -- 
+Jamie Duct Tape must have been in a hurry... A component should just concern itself with aligning models with the UI. App.Component is talking directly to localstorage. Seems to me we need another level of indirection here. Add a storage service and change the local storage code, so that it talks to the service instead.
+
