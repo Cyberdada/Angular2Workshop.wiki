@@ -227,3 +227,17 @@ This pattern will match on any JavaScript file ( ** / * .js) but only if a sibli
 In my opinion the hardest thing in Angular 2 is setting up the environment. Of course there are tools for that. One is called Angular Command Line Interface aka Angular CLI. It's currently in pre alpha, and for now, personally I find it easier to scaffold my own code. You should check it out though. :)
 
 There is also a seed project <https://github.com/mgechev/angular2-seed>
+
+### Work loop 
+* Go to the working directory of the application  
+* Start a cmd, type tsc -w
+* Start a new cmd , type lite-server
+* Open up solution in your favorite editor
+* Buy two new monitors, so that we don't miss the glory of the command prompts
+
+You can of course bypass the start a cmd yada yada, I just like to manually open cmd windows and type :) 
+Compare the package.json file supplied with Project 1 with the Package.json file shown in 
+<https://angular.io/docs/ts/latest/quickstart.html>    
+If you want to recreate the script macic shown there, go ahead and copy the scripts section and add the concurrently dependency, then type npm install 
+then you only have to type npm start 
+you have to keep an eye on the lite-server command window though, because it sometimes stops unexpectedly
