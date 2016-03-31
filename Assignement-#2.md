@@ -8,7 +8,7 @@ Anyways,  I did some digging of my own, and found a webpage all about something 
 
 ```Basic
 Hi, 
-this the JSON for a room. Tell him to begin with a form that posts that json.
+this the JSON for a room. Tell him to begin with a form that posts that JSON.
 I haven't done any validation on the server yet, (it's on my list, 
 I will probably get to it next week.) 
 So I need him to do all validation on the client side. 
@@ -24,6 +24,9 @@ Type should be one of indoors/outdoors/under water/in space / other
 the code does not have to bother with the actions for now. 
 I read a bit about this new Angular 2 stuff, looks cool, 
 tell him to go with Model Driven Forms 
+
+Ciao , 
+Matt from Earth
 ```
 
 
