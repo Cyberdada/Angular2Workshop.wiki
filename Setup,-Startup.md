@@ -238,9 +238,11 @@ There is also a seed project <https://github.com/mgechev/angular2-seed>
 * Open up solution in your favorite editor
 * Buy two new monitors, so that we don't miss the gory glory of the command prompts
 
-You can of course bypass the start a cmd yada yada, I just like to manually open cmd windows and type :) 
+You can of course bypass the start a cmd yada yada,  
+I just like to manually open cmd windows and type :) 
 Compare the package.json file supplied with Project 1 with the Package.json file shown in 
 <https://angular.io/docs/ts/latest/quickstart.html>    
+
 If you want to recreate the script macic shown there, go ahead and copy the scripts section and add the concurrently dependency, then type npm install 
-then you only have to type npm start 
+after that, you only have to type npm start 
 You have to keep an eye on the lite-server command window though, because it sometimes stops unexpectedly.
