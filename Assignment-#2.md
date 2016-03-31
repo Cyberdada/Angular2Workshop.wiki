@@ -4,7 +4,7 @@ Yowsa.
 
 Thanks for the HangMan hack. I talked to my Son about it over lunch, and he wasn't that impressed...
 So I asked him for advice, and he started mumbling on about adventures and ecafés and dungeons and fantasy books yada yada yada.
-Anyways,  I did some digging of my own, and found a webpage all about something they call adventure games. I think that is the direction we should be heading towards. Im thinking like MineCraft, but more basic! A text adventure where everyone can create their one rooms, how cool is that? I talked to a friend of Jimmie Duct Tape, goes by the name of Matt from Earth. He says he's going to give you an IPA later today, but that you were to build a new component, a form for the Adventure game.  He sent me some specs. 
+Anyways,  I did some digging of my own, and found a webpage all about something they call adventure games. I think that is the direction we should be heading towards. Im thinking like MineCraft, but more basic! A text adventure where everyone can create their one rooms, how cool is that? I talked to a friend of Jamie Duct Tape, goes by the name of Matt from Earth. He says he's going to give you an IPA later today, but that you were to build a new component, a form for the Adventure game.  He sent me some specs. 
 
 ```Basic
 Hi, 
