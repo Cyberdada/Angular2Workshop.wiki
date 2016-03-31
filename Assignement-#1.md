@@ -1,0 +1,41 @@
+
+<img src="http://devbasu.com/wp-content/uploads/2015/04/describe-your-ideal-boss.jpg" height="250px" />
+
+Hi Kid, 
+
+Welcome aboard.  
+Listen, I got the project of your life in my backhand! I was talking to my Son the other day, and he told me retro games was the new Black. So I contracted this guy called Jamie Duct Tape, and he started working on this great old game called HangMan. He was doing it something called Angel Eyes 2... (Sounds like a Chuck Norris film to me...). Only problem is, he got hit by a train the other day... 
+So I got this codebase, but it's not quite ready...
+
+When I asked for the SAD (What is that anyway? ), he mailed me this picture.
+![Project1 - Overview](http://cyberdada.com/images/Project1.png)
+
+When he did a demo on it for me you could log in, but not much more. 
+He said he just needed to finish the hangman component, and jack it into the main app component. He claimed he was 95% done. 
+So do me favour finish it of, and git on with it. Code by 12. :8ball: 
+
+
+***
+
+This should get you familiarised with 
+
+* Input
+* Output
+
+Lifecycle Hooks, (just)
+* OnInit  
+
+* Component
+* Metadata  
+
+* Application
+* Composition  
+ 
+built in directives such as 
+*ngIf
+*ngFor
+*ngClass
+
+Ok lets open up the project 
+
+
