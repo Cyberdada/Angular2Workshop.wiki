@@ -1,32 +1,4 @@
-# Angular 2
-
-![](https://angular.io/resources/images/devguide/architecture/overview2.png)
-
-[https://angular.io/docs/ts/latest/guide/architecture.html](https://angular.io/docs/ts/latest/guide/architecture.html)
-
-* Module
-* Component
-* Template
-* Metadata
-* Data Binding
-* Directive
-
-
-
-* Service
-* Dependency Injection
-* Routing
-
-# WHY ? 
-
-# Some history
-
-
-
-
-
-## Installation
-
+## Node JS
 
 Install nodejs -Latest and greatest. We will not be using Node itself, but we will be using its excellent package manager, npm.
 
@@ -57,12 +29,18 @@ if not, type
 
 It seems that every installation of tsc adds a line to the Path system variable and if you have installed it previously you could have another installation lurking. If so, you need to edit the path so it' pointing to the tsc compiler you just installed, it should be in %user%\AppData\Roaming (on windows.)  
 
+##Editors
+I have tried to use Sublime, Visual Studio and Visual Studio Code. Of these I like Visual Studio Code best, because I do not have to install any special packages for Typescript to make it work. (Sublime lovers, correct me if I am wrong.) I find the normal Visual Studio to be to heavy, and it's easier to get lost there than in Visual Studio Code.  Jet Brains Web Storm looks great, but I havent tried it. (It has syntax highlighting of the HTML template when it's inline. That is one feature I would like to have in Visual Studio Code.
 
-##Visual Studio Code tips
+Download Sublime: 
+ 
+
+###Visual Studio Code tips
 Ctrl + P to quickly switch between files
 hide js files.
 
- For TypeScript, you can exclude generated JavaScript for TypeScript files with: "**/*.js": {"when": "$(basename).ts"}.
+For TypeScript, you can exclude generated JavaScript for TypeScript files with: "**/*.js": {"when": "$(basename).ts"}.
+This pattern will match on any JavaScript file (**/*.js) but only if a sibling TypeScript file with the same name is present. The file explorer will no longer show derived resources for JavaScript if they are compiled to the same location. Configure this with the files.exclude setting in your workspace settings (**File > Preferences > Workspace Settings**).
 
 ## Angular cli and Angular 2 Seed
 [angular cli](https://github.com/angular/angular-cli#usage)
@@ -174,4 +152,3 @@ Whats new here is the for loop starts with
 **#name** **of** avengers
 
 \#name is an inline variable 
-
