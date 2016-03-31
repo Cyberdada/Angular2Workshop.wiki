@@ -37,6 +37,7 @@ A styleguide for people that do not have any style.
 ### [John Papas Tour Of Heroes] (https://github.com/johnpapa/angular2-tour-of-heroes)
  
 An Example app heavily used on angular.io 
+It's a good example of how to do routing. 
 
 ***
 
