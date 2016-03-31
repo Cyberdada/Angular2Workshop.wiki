@@ -5,7 +5,7 @@ TypeScript related stuff that is good to know.
 
 <http://www.typescriptlang.org/docs/tutorial.html>
 
-\+Some acronyms spelled out
+### Some acronyms spelled out
 
 Javascript = Ecmascript
 
