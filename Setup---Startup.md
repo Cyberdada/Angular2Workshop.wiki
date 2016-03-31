@@ -92,6 +92,7 @@ The app component is called the root component, the entry for your application. 
 
 Edit **app.ts**
 
+```Typescript
 export class AppComponent {
 	  name: string;
 	  avengers : Array<string> =  ["Captain America", "Hulk", "Thor"];
@@ -99,6 +100,7 @@ export class AppComponent {
 	    this.name = 'Bear2';
 	  }
 	}
+```
 
 1) we added a reference to a list **avengers**
 
@@ -139,9 +141,31 @@ type
 ```
 lite-server
 ```
+If all goes well a web browser opens up after a while.  
+It's serving on port 3000   
+and its saying: 
+```
+Cannot GET /
+```
 
+Cool ? 
+Nope. Ok add to the path, make it look like this:   
+```
+http://localhost:3000/app.html
+```
 
-##Clone Repo and get it on
+Awesomeness! You will notice that the page says connected to browser sync, which means that any time you change the HTML the file will reload. (I am old school, so I always press F5 a couple of times too, just in case...)  
+To reach Nirvana we would like it to reload when we change the code :) We are getting close.
+
+These little applications are compiled via a Typescript compiler 
+referenced in the html:  
+
+<script src="https://npmcdn.com/typescript@1.8.9/lib/typescript.js"></script>
+
+This is ok for a small app, but for the big application we are going to build we want everything installed locally, 
+so that we can reach Nivea.
+
+##Clone the Repo and get it on
 
 [Clone repository](https://help.github.com/articles/cloning-a-repository/)
 
@@ -168,6 +192,11 @@ if not, type
 `where tsc`
 
 It seems that every installation of tsc adds a line to the Path system variable and if you have installed it previously you could have another installation lurking. If so, you need to edit the path so it' pointing to the tsc compiler you just installed, it should be in %user%\AppData\Roaming (on windows.)  
+
+What we want is for the typescript compiler to keep watching our repo and compile TS files as soon as we save them, 
+to do that, in the application folder type tsc -w   
+w means watch. Now we are in REPL heaven. 
+
 
 ##Editors
 I have tried to use Sublime, Visual Studio and Visual Studio Code. Of these I like Visual Studio Code best, because I do not have to install any special packages for Typescript to make it work. (Sublime lovers, correct me if I am wrong.) I find the normal Visual Studio to be to heavy, and it's easier to get lost there than in Visual Studio Code.  Jet Brains Web Storm looks great, but I havent tried it. (It has syntax highlighting of the HTML template when it's inline. That is one feature I would like to have in Visual Studio Code.)
