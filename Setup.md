@@ -40,9 +40,10 @@ I have tried to use Sublime, Visual Studio and Visual Studio Code. Of these I li
 <https://www.jetbrains.com/webstorm/download/#section=windows-version>
 
 ###Visual Studio Code tips
-Ctrl + P to quickly switch between files
 
-####hide js files.
+* Ctrl + P to quickly switch between files
+
+* hide js files.
 For TypeScript, you can exclude generated JavaScript for TypeScript files with: 
 ```
 "**/*.js": {"when": "$(basename).ts"}.
@@ -57,30 +58,42 @@ In my opinion the hardest thing in Angular 2 is setting up the environment. Of c
 There is also a seed project <https://github.com/mgechev/angular2-seed>
 
 ## Hello worldy
-app.ts
-```Typescript
-import {Component} from 'angular2/core;
-import {bootstrap} from 'angular2/platform/browser;
+This is a light variation of <https://angular.io/resources/live-examples/quickstart/ts/plnkr.html>
+you need to keep this directory structure
 
+```
+app.html   
+app  
+--app.component.ts  
+--main.ts  
+```
+otherwise it will not work. 
+
+app.component.ts
+```Typescript
+import {Component} from 'angular2/core';
 
 // Annotation section
 @Component({
   selector: 'my-app',
   template: '<h1>Hello {{name}}</h1>'
+})
 
-
-export class MyAppComponent {
+ export class AppComponent {
   name: string;
   constructor() {
     this.name = 'World';
-  }
 }
 
-bootstrap(MyAppComponent);
 ```
+main.ts
 
+```Typescript
+import {bootstrap}    from 'angular2/platform/browser';
+import {AppComponent} from './app.component';
 
-
+bootstrap(AppComponent);
+```
 	
 
 
@@ -88,13 +101,13 @@ bootstrap(MyAppComponent);
 
 app.html
 ```html
-	<html>
-	  <head>
-	    <title>Angular 2 Quickstart</title>
+ <html>
+      <head>
+        <title>Angular 2 Quickstart</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.35.0/es6-shim.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/systemjs/0.19.20/system-polyfills.js"></script>
     <script src="https://npmcdn.com/angular2@2.0.0-beta.12/es6/dev/src/testing/shims_for_IE.js"></script>   
-    
+
     <script src="https://code.angularjs.org/2.0.0-beta.12/angular2-polyfills.js"></script>
     <script src="https://code.angularjs.org/tools/system.js"></script>
     <script src="https://npmcdn.com/typescript@1.8.9/lib/typescript.js"></script>
@@ -111,13 +124,13 @@ app.html
       System.import('app/main')
             .then(null, console.error.bind(console));
     </script>
-	  </head>
-	  <body>
-	    <!-- The app component created in app.ts -->
-	    <my-app></my-app>
-	    <script>System.import('app');</script>
-	  </body>
-	</html>
+  </head>
+
+  <!-- 3. Display the application -->
+  <body>
+    <my-app>Loading...</my-app>
+  </body>
+</html>
 ```
 The app component is called the root component, the entry for your application
 
@@ -125,13 +138,11 @@ The app component is called the root component, the entry for your application
 
 Edit **app.ts**
 
-	class MyAppComponent {
+export class AppComponent {
 	  name: string;
-	  avengers : Array<string>;
+	  avengers : Array<string> =  ["captain america", "Hulk", "Thor"];
 	  constructor() {
 	    this.name = 'Bear2';
-	    this.avengers = ["captain america", "Hulk", "Thor"];
-	    
 	  }
 	}
 
@@ -142,20 +153,21 @@ Edit **app.ts**
 3) Edit the template to loop a list
 
 	  template: `
-	  <p>My name: {{ name }}</p>
+	  	  <p>My name: {{ name }}</p>
 	  <p>Friends:</p>
 	  <ul>
-	     <li *ngFor="#name in avengers">
-	        {{ name }}
+	     <li *ngFor="#name of avengers #ix=index">
+	        {{ name }} nr {{(ix+1) *5}}
 	     </li>
 	  </ul>
 	`
 
 Whats new here is the for loop starts with
  
-1) *ngFor
+1) *ngFor 
 
 2) to loop the items you type
 **#name** **of** avengers
 
-\#name is an inline variable 
+\#name is called inline template variable
+\#ix is set to the index of the loop.  
