@@ -71,38 +71,61 @@ In my opinion the hardest thing in Angular 2 is setting up the environment. Of c
 
 There is also a seed project <https://github.com/mgechev/angular2-seed>
 
-## Your first app
+## Hello worldy
 app.ts
+```Typescript
+import {Component} from 'angular2/core;
+import {bootstrap} from 'angular2/platform/browser;
 
-	import {Component, View, bootstrap} from 'angular2/angular2';
-	
-	// Annotation section
-	@Component({
-	  selector: 'my-app'
-	})
-	@View({
-	  template: '<h1>Hello {{ name }}</h1>'
-	})
-	// Component controller
-	class MyAppComponent {
-	  name: string;
-	  constructor() {
-	    this.name = 'Some name';
-	  }
-	}
-	
-	bootstrap(MyAppComponent);
 
-**Component** and **View** are annotations that the MyAppComponent class will be annotated with.
+// Annotation section
+@Component({
+  selector: 'my-app',
+  template: '<h1>Hello {{name}}</h1>'
+
+
+export class MyAppComponent {
+  name: string;
+  constructor() {
+    this.name = 'World';
+  }
+}
+
+bootstrap(MyAppComponent);
+```
+
+
+
+	
+
+
+**Component** is an annotation that the MyAppComponent class will be annotated with.
 
 app.html
-
+```html
 	<html>
 	  <head>
 	    <title>Angular 2 Quickstart</title>
-	    <script src="https://github.jspm.io/jmcriffey/bower-traceur-runtime@0.0.87/traceur-runtime.js"></script>
-	    <script src="https://jspm.io/system@0.16.js"></script>
-	    <script src="https://code.angularjs.org/2.0.0-alpha.28/angular2.dev.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.35.0/es6-shim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/systemjs/0.19.20/system-polyfills.js"></script>
+    <script src="https://npmcdn.com/angular2@2.0.0-beta.12/es6/dev/src/testing/shims_for_IE.js"></script>   
+    
+    <script src="https://code.angularjs.org/2.0.0-beta.12/angular2-polyfills.js"></script>
+    <script src="https://code.angularjs.org/tools/system.js"></script>
+    <script src="https://npmcdn.com/typescript@1.8.9/lib/typescript.js"></script>
+    <script src="https://code.angularjs.org/2.0.0-beta.12/Rx.js"></script>
+    <script src="https://code.angularjs.org/2.0.0-beta.12/angular2.dev.js"></script>
+
+    <!-- 2. Configure SystemJS -->
+    <script>
+      System.config({
+        transpiler: 'typescript', 
+        typescriptOptions: { emitDecoratorMetadata: true }, 
+        packages: {'app': {defaultExtension: 'ts'}} 
+      });
+      System.import('app/main')
+            .then(null, console.error.bind(console));
+    </script>
 	  </head>
 	  <body>
 	    <!-- The app component created in app.ts -->
@@ -110,7 +133,7 @@ app.html
 	    <script>System.import('app');</script>
 	  </body>
 	</html>
-
+```
 The app component is called the root component, the entry for your application
 
 ## Second app, add data
@@ -133,99 +156,22 @@ Edit **app.ts**
 
 3) Edit the template to loop a list
 
-Add NgFor to import list 
-
-	import {Component, View, bootstrap, NgFor } from 'angular2/angular2';
-
-Also we added the property directives to
-import our loop construct **NgFor** 
-
-	@View({
 	  template: `
 	  <p>My name: {{ name }}</p>
 	  <p>Friends:</p>
 	  <ul>
-	     <li *ng-for="#name of avengers">
+	     <li *ngFor="#name in avengers">
 	        {{ name }}
 	     </li>
 	  </ul>
-	`,
-	directives : [ NgFor ]
-	})
+	`
 
 Whats new here is the for loop starts with
  
-1) *ng-for
+1) *ngFor
 
 2) to loop the items you type
 **#name** **of** avengers
 
-NOT ng-repeat="item in items"
+#name is an inline variable 
 
-## Third app, creating a service 
-Basically we move the data from app.ts to a service. Then we inject the service.
-
-**avengerService.ts**
- 
-	class AvengerService{
-		names: Array<string>;
-		
-		constructor(){
-			this.names= ["captain america", "Hulk", "Thor"];
-		}
-	}
-
-**app.ts**
-
-1) we need to add imports
-
-The service itself
-	
-	import { AvengerService } from 'avengerService';
-
-Angular dependency injection
-	
-	import { Inject } from 'angular2/di';
-
-2) tell component we want to inject something
-
-	@Component({
-	  selector: 'my-app',
-	  appInjector : [ AvengerService ]
-	})	
-3) Inject it via constructor
-
-	class MyAppComponent {
-	  name: string;
-	  avengers : Array<string>;
-	  constructor(
-	    @Inject(AvengerService) avengerService:AvengerService ) {
-	    this.name = 'Nick fury';
-	    this.avengers = avengerService.avengers;
-	    
-	  }
-	}
-
-### Let's add something more, constructs
-Let's add the ng-if
-
-1) Add import
-
-	{ NgIf } from 'angular2/angular2';
-2) Add to template
-
-	@View({
-		template : 
-			`<p *ng-if="avengers.length === 3">One avenger is missing</p>`
-		directives : [ NgIf ] 
-	});	
-
-## Third app - inputs
-
-<input #todo // not part of model, temp value
-
-<input [value]="todo"  // one-way binding from model
-
-
-## Fourth app, ajax
-## Fifth app routing
