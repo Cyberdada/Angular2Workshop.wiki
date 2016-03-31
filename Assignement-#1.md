@@ -10,6 +10,10 @@ So I got this codebase, but it's not quite ready...
 When I asked for the SAD (What is that anyway? ), he mailed me this picture.
 ![Project1 - Overview](http://cyberdada.com/images/Project1.png)
 
+And asked me to git this repository
+
+https://github.com/Cyberdada/Angular2Worksho.git
+
 When he did a demo on it for me you could log in, but not much more. 
 He said he just needed to finish the hangman component, and jack it into the main app component. He claimed he was 95% done. 
 So do me favour finish it of, and git on with it. Code by 12. :8ball: 
