@@ -1,3 +1,5 @@
+<img src="http://devbasu.com/wp-content/uploads/2015/04/describe-your-ideal-boss.jpg" height="250px" />
+
 Yowsa. 
 
 Thanks for the HangMan hack. I talked to my Son about it over lunch, and he wasn't that impressed...
