@@ -51,7 +51,7 @@ bootstrap(AppComponent);
 ```
 
 
-**Component** is an annotation that the MyAppComponent class will be annotated with.
+**Component** is an annotation that the AppComponent class will be annotated with.
 
 app.html
 ```html
@@ -86,15 +86,15 @@ app.html
   </body>
 </html>
 ```
-The app component is called the root component, the entry for your application
+The app component is called the root component, the entry for your application. It's bootstrapped in main.ts
 
-## Second app, add data
+## Second app, a litle array never hurt anyone  
 
 Edit **app.ts**
 
 export class AppComponent {
 	  name: string;
-	  avengers : Array<string> =  ["captain america", "Hulk", "Thor"];
+	  avengers : Array<string> =  ["Captain America", "Hulk", "Thor"];
 	  constructor() {
 	    this.name = 'Bear2';
 	  }
@@ -125,6 +125,21 @@ Whats new here is the for loop starts with
 
 \#name is called inline template variable
 \#ix is set to the index of the loop.  
+
+
+To get this running you need a webserver, 
+lets install lite-server via npm 
+
+```
+npm install lite-server -g  
+```
+
+open the directory where you saved app.html
+type 
+```
+lite-server
+```
+
 
 ##Clone Repo and get it on
 
