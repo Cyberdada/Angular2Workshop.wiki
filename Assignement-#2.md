@@ -6,17 +6,21 @@ Anyways,  I did some digging of my own, and found a webpage all about something 
 
 ```Basic
 Hi, this the JSON for a room. Tell him to begin with a form that posts that json.
-I haven't done any validation on the server yet, (it's on my list, I will probably get to it next week.) 
+I haven't done any validation on the server yet, (it's on my list, 
+I will probably get to it next week.) 
 So I need him to do all validation on the client side. 
 for now, hard coded dungeonId to 56ec088f68057ee424aed1db
 name and description are required,
-the image url is not required, but it should be valid http, bonus if he can check that the suffix is correct
+the image url is not required, but it should be valid http, 
+bonus if he can check that the suffix is correct
  (jpeg, gif or png I guess.)  
 An async validation of the uniqueness of the name would be nice,
 can he fake that with a service call that saves to local storage? 
-All rooms should have at least one exit.  Type should be one of indoors/outdoors/under water/in space / other
+All rooms should have at least one exit.  
+Type should be one of indoors/outdoors/under water/in space / other
 the code does not have to bother with the actions for now. 
-I read a bit about this new Angular 2 stuff, looks cool, tell him to go with Model Driven Forms 
+I read a bit about this new Angular 2 stuff, looks cool, 
+tell him to go with Model Driven Forms 
 ```
 
 
