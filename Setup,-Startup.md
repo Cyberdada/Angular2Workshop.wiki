@@ -53,7 +53,7 @@ bootstrap(AppComponent);
 ```
 
 
-**Component** is an annotation that the AppComponent class will be annotated with.
+@Component is an annotation that the AppComponent class will be annotated with.
 
 app.html
 ```html
