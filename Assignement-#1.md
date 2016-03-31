@@ -7,12 +7,15 @@ Welcome aboard.
 Listen, I got the project of your life in my backhand! I was talking to my Son the other day, and he told me retro games was the new Black. So I contracted this guy called Jamie Duct Tape, and he started working on this great old game called HangMan. He was doing it something called Angel Eyes 2... (Sounds like a Chuck Norris film to me...). Only problem is, he got hit by a train the other day... 
 So I got this codebase, but it's not quite ready...
 
-When I asked for the SAD (What is that anyway? ), he mailed me this picture.
+Before he left us, he seemed quite tired, and I asked him if he was sad, then he mailed me this picture.
 ![Project1 - Overview](http://cyberdada.com/images/Project1.png)
 
-And asked me to git this repository
+Header of the email was - Heres your f\***ing SAD
+he also wrote me  to git this repository
 
 https://github.com/Cyberdada/Angular2Worksho.git
+
+FTW? 
 
 When he did a demo on it for me you could log in, but not much more. 
 He said he just needed to finish the hangman component, and jack it into the main app component. He claimed he was 95% done. 
