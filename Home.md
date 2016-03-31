@@ -25,7 +25,7 @@ Enough of the sales talk....
 
 Basically an Angular 2 application is a set of components that form a component tree. The Tree is connected to the world via services. Information trickles in towards the root via events, and out to the root via attributes.
 
-Let's take a look at an Angular 2 <a href="https://angular.io/resources/live-examples/quickstart/ts/plnkr.html" target="_blank">Hello World</a>
+Take a look at an Angular 2 <a href="https://angular.io/resources/live-examples/quickstart/ts/plnkr.html" target="_blank">Hello World</a>
 
 This is as simple as it can get in Angular 2. The only thing intimidating here is the html file with all it's imports. The html tag called \<my-app\> is resolved and replaced by the template defined in app.component.ts
  
