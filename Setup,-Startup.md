@@ -1,3 +1,5 @@
+###(stand up for your bytes) 
+
 These basic setup steps are also laid out here:   
 <https://angular.io/docs/ts/latest/quickstart.html>  
 If you feel that the information here is a bit terse, please check out the angular.io quickstart. 
