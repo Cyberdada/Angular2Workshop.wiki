@@ -201,7 +201,7 @@ w means watch. Now we are in REPL heaven.
 
 
 ##Editors
-I have tried to use Sublime, Visual Studio and Visual Studio Code. Of these I like Visual Studio Code best, because I do not have to install any special packages for Typescript to make it work. (Sublime lovers, correct me if I am wrong.) I find the normal Visual Studio to be to heavy, and it's easier to get lost there than in Visual Studio Code.  Jet Brains Web Storm looks great, but I havent tried it. (It has syntax highlighting of the HTML template when it's inline. That is one feature I would like to have in Visual Studio Code.)
+I have tried to use Sublime, Visual Studio and Visual Studio Code. Of these I like Visual Studio Code best, because I do not have to install any special packages for Typescript to make it work. (Sublime lovers, correct me if I am wrong.) I find the normal Visual Studio to be too heavy, it's constantly nagging me about the license, and it's easier to get lost there than in Visual Studio Code.  Jet Brains Web Storm looks great, but I havent tried it. (It has syntax highlighting of the HTML template when it's inline. That is one feature I would like to have in Visual Studio Code.)
 
 **Download Sublime**
  <https://www.sublimetext.com/3>  
