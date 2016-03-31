@@ -1,6 +1,6 @@
 ## Some links worth exploring
 
-Psst, tip from the Coach  
+Psst, tip from the Coach.  
    When browsing Angular 2 related material, always check out the dates, much of what was written in 2015 is obsolete.
 
 ### [angular.io](http://angular.io)
