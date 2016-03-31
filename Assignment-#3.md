@@ -1,4 +1,4 @@
-<img src="http://devbasu.com/wp-content/uploads/2015/04/describe-your-ideal-boss.jpg" height="270px" />
+<img src="http://devbasu.com/wp-content/uploads/2015/04/describe-your-ideal-boss.jpg" height="270px" />  
 Whazzup?
 
 Matt from Earth really rocks! He just sent me the APE for the Adventure. 
