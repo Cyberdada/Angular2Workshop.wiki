@@ -78,8 +78,8 @@ JSON FKTW Tell him you only do MEDEA! :8ball:
 Forms forms forms.  
 
 A tip from the coach : Earlier on in the project the templates where inlined in the component. This time I think
-we should keep it in a separate file. Create a html file called room.component.html 
-and reference it in the component like this: templateUrl:'room.component.html'  
+we should keep it in a separate file.  
+Create a html file called room.component.html and reference it in the component like this:   templateUrl:'room.component.html'  
 
 Here are some good resources on them:  
 
