@@ -34,7 +34,8 @@ Don't bother with the verbs, the objects and the player yet. I think he will coo
 Bonus round  
 You are free to implement interfaces to all the other endpoints, an object editor would be nice too :smiley: 
 
-*** Alternative Round
+*** 
+Alternative Round
 Go grab some :beers: 
 
 
