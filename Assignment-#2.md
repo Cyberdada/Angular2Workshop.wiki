@@ -17,6 +17,8 @@ name and description are required,
 the image url is not required, but it should be valid http, 
 bonus if he can check that the suffix is correct
  (jpeg, gif or png I guess.)  
+Of course Exits should only lead to existing rooms, 
+but he needs to mockup a list of like 4-8 rooms to choose from. 
 An async validation of the uniqueness of the name would be nice,
 can he fake that with a service call that saves to local storage? 
 All rooms should have at least one exit.  
@@ -71,4 +73,8 @@ JSON FKTW Tell him you only do MEDEA! :8ball:
 
 
 ***
-Bonus Round - The code in the login component is doing all kinds of freeform validations. Change it so uses Model Driven Forms. 
+Bonus Round - 
+
+* In the form, always present North, South, East and West as viable exists, but make it possible for user to create another exit that is more freeform. 
+
+* The code in the login component is doing all kinds of freeform validations. Change it so uses Model Driven Forms. 
