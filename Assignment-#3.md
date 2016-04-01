@@ -7,10 +7,12 @@ It's all here in glorious technicolor:
 <https://github.com/Cyberdada/adv1>
 
 It looks really cool and sophisticated.  
-I asked him what to do if I wanted some more features, and then he told me to make a pull request.
+I asked him what to do if I wanted some more features, and then he told me I should make a pull request... ?  
 Habla engles?  
 
-Can you fix the editor by 5 Today?  
+Can you fix the editor by 5 Today? 
+I got some guys coming over tomorrow, and I really want to show them some awesomeness.  
+Vegas here we come!  
 I want it YESTERDAY  :8ball: 
 
 
