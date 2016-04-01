@@ -25,8 +25,7 @@ can he fake that with a service call that saves to local storage?
 All rooms should have at least one exit.  
 Type should be one of indoors/outdoors/under water/in space / other
 the code does not have to bother with the actions for now. 
-I read a bit about this new Angular 2 stuff, looks cool, 
-tell him to go with Model Driven Forms 
+
 
 Ciao , 
 Matt from Earth
@@ -79,4 +78,4 @@ Bonus Round -
 
 * In the form, always present North, South, East and West as viable exists, but make it possible for user to create another exit that is more freeform. 
 
-* The code in the login component is pretty hairy. Change it so it uses Model Driven Forms. 
+* The code in the login component is pretty hairy. Can you improve it?
