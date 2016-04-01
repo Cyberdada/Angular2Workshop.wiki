@@ -62,7 +62,7 @@ If you have looked at the word service, you might be wondering about the marked 
 
 ```
 
-This is needed for Angulars inbuilt Dependency Framework, but as the service is not dependent on other services, the framework does not need to resolve the service. 
-It is best practise though to decorate all services with  @Injectable, so that you do not run into problems later on when adding to the complexity of the service. 
+This is needed for Angulars inbuilt Dependency Framework, but as the service is not dependent on other services, the framework does not need to resolve the service.  
+It is best practise though to decorate all services with  @Injectable, so that you do not run into problems later on when adding to the complexity of the service, so please remove the double dashes.  
 Dependency injection is out of scope for this workshop, here is a good article about Dependency Injection in Angular 2:
 <https://angular.io/docs/ts/latest/guide/dependency-injection.html>
