@@ -23,7 +23,7 @@ There is a pretty good overview of the architecture here: <br />
 
 Enough of the sales talk....
 
-Basically an Angular 2 application is a set of components that form a component tree. The Tree is connected to the world via services. Information trickles in towards the root via events, and out to the root via attributes.
+Basically an Angular 2 application is a set of components that form a component tree. The Tree is connected to the world via services. Information trickles in towards the root via events, and out to the root via attributes. The Components are represented by html tags. 
 
 Take a look at an Angular 2 <a href="https://angular.io/resources/live-examples/quickstart/ts/plnkr.html" target="_blank">Hello World</a>
 
