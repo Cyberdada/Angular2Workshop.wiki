@@ -48,3 +48,16 @@ Ok lets open up the project
 Bonus round -- 
 Jamie Duct Tape must have been in a hurry... A component should just concern itself with aligning models with the UI. App.Component is talking directly to localstorage. Seems to me we need another level of indirection here. Add a storage service and change the local storage code, so that it talks to the service instead.
 
+
+If you have looked at the word service, you might be wondering about the marked out lines on top: 
+```
+//import {Injectable} from 'angular2/core';
+
+//@Injectable()
+
+```
+
+This is needed for Angulars inbuilt Dependency Framework, but as the service is not dependent on other services, the framework does not need to resolve the service. 
+It is best practise though to decorate all services with  @Injectable, so that you do not run into problems later on when adding to the complexity of the service. 
+Dependency injection is out of scope for this workshop, here is a good article about Dependency Injection in Angular 2:
+<https://angular.io/docs/ts/latest/guide/dependency-injection.html>
