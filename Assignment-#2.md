@@ -74,8 +74,17 @@ JSON FKTW Tell him you only do MEDEA! :8ball:
 
 ***
 <img src="http://1.bp.blogspot.com/-aeF1Vhzaeck/UQnxO4lKlkI/AAAAAAAAGc0/1ajSxMIqBqc/s1600/SMCARRADINE2.jpg" height="250px" />  
+
+Forms forms forms. 
+Here are some good resources on them:  
+
+https://angular.io/docs/ts/latest/guide/forms.html  
+
+A plunker demonstrating usage of formbuilder  
+http://plnkr.co/edit/6RkM0eRftf3KQpoDCktz?p=preview  
+
 Bonus Round - 
 
 * In the form, always present North, South, East and West as viable exists, but make it possible for user to create another exit that is more freeform. 
 
-* The code in the login component is pretty hairy. Can you improve it?
+* The form code in the login component is not very Angularian. Can you improve it?
