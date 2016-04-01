@@ -77,9 +77,21 @@ JSON FKTW Tell him you only do MEDEA! :8ball:
 
 Forms forms forms.  
 
-A tip from the coach : Earlier on in the project the templates where inlined in the component. This time I think
-we should keep it in a separate file.  
+Some tips from the coach : 
+Earlier on in the project the templates where inlined in the component. This time I think
+we should keep it in a separate file. The html could get pretty hairy.  
+Speaking of pretty, focus on getting it working first, make it pretty later.  
+   
 Create a html file called room.component.html and reference it in the component like this:   templateUrl:'room.component.html'  
+
+Have you heard about the Elvis operator? 
+Unlike Angular when showing values, Angular 2 gets upset if the value is null or undefined,  
+and it will throw an error right into your console.  
+so they came up with the Elvis operator, it looks like this ?.
+```
+{{room?.name}} 
+```
+means if there is a room, it will display the name, otherwise nothing will be displayed.
 
 Here are some good resources on them:  
 
