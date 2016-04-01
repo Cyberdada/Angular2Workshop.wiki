@@ -73,6 +73,7 @@ JSON FKTW Tell him you only do MEDEA! :8ball:
 
 
 ***
+<img src="http://1.bp.blogspot.com/-aeF1Vhzaeck/UQnxO4lKlkI/AAAAAAAAGc0/1ajSxMIqBqc/s1600/SMCARRADINE2.jpg" height="250px" />  
 Bonus Round - 
 
 * In the form, always present North, South, East and West as viable exists, but make it possible for user to create another exit that is more freeform. 
