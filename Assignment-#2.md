@@ -86,5 +86,3 @@ http://plnkr.co/edit/6RkM0eRftf3KQpoDCktz?p=preview
 Bonus Round - 
 
 * In the form, always present North, South, East and West as viable exists, but make it possible for user to create another exit that is more freeform. 
-
-* The form code in the login component is not very Angularian. Can you improve it?
