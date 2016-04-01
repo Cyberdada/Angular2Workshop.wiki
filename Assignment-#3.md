@@ -26,7 +26,7 @@ We need to present him with something that works. Baby Steps.
 
 * Build upon the room form, connect it to the backend via RXJS.  
 You should be able to save the room to the backend, confirm save, and present the saved data. 
-* Create new component that allows you to walk from room to room via the exists, and connect that to the Backend
+* Create a new component that allows you to walk from room to room via the exists, and connect that to the Backend
 
 Don't bother with the verbs, the objects and the player yet. I think he will cool down if you can show him these two components. 
 
