@@ -16,15 +16,16 @@ Vegas here we come!
 I want it YESTERDAY  :8ball: 
 
 
-***
+***  
+
 <img src="http://s3-us-west-2.amazonaws.com/images.hellogiggles.com/uploads/2015/04/27/stressed-out-panicked-kitten-500x375c.jpg" height="250px" />  
 
 The CIO went apeshit...
 This is never going to work out, the API is of questionable quality, and we are getting closer to FUBAR territory...
 We need to present him with something that works. Baby Steps.
 
-* Build upon the room form, connect it to the backend via RXJS. 
-** You should be able to save the room to the backend, confirm save, and present the saved data. 
+* Build upon the room form, connect it to the backend via RXJS.  
+You should be able to save the room to the backend, confirm save, and present the saved data. 
 * Create new component that allows you to walk from room to room via the exists, and connect that to the Backend
 
 Don't bother with the verbs, the objects and the player yet. I think he will cool down if you can show him these two components. 
