@@ -93,7 +93,7 @@ so they came up with the Elvis operator, it looks like this ?.
 ```
 means if there is a room, it will display the name, otherwise nothing will be displayed.
 
-Here are some good resources on them:  
+Here are some good resources on forms:  
 
 https://angular.io/docs/ts/latest/guide/forms.html  
 
