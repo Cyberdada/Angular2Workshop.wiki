@@ -88,6 +88,10 @@ https://angular.io/docs/ts/latest/guide/forms.html
 A plunker demonstrating usage of formbuilder  
 http://plnkr.co/edit/6RkM0eRftf3KQpoDCktz?p=preview  
 
+As you are going to mock the fetching of other rooms, I think that warrants a service, 
+call it room.service.ts  
+:laughing: 
+
 Bonus Round - 
 
 * In the form, always present North, South, East and West as viable exists, but make it possible for user to create another exit that is more freeform. 
