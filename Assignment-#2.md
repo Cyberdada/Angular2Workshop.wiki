@@ -75,7 +75,12 @@ JSON FKTW Tell him you only do MEDEA! :8ball:
 ***
 <img src="http://1.bp.blogspot.com/-aeF1Vhzaeck/UQnxO4lKlkI/AAAAAAAAGc0/1ajSxMIqBqc/s1600/SMCARRADINE2.jpg" height="250px" />  
 
-Forms forms forms. 
+Forms forms forms.  
+
+A tip from the coach : Earlier on in the project the templates where inlined in the component, this time I think
+we should keep it in a separate file. Create a html file called room.component.html 
+and reference it in the component like this: templateUrl:'room.component.html'  
+
 Here are some good resources on them:  
 
 https://angular.io/docs/ts/latest/guide/forms.html  
