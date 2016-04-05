@@ -238,7 +238,7 @@ There is also a seed project <https://github.com/mgechev/angular2-seed>
 * Go to the working directory of your application  
 * Start a cmd, type tsc -w
 * Start a new cmd , type lite-server
-* Open up solution in your favorite editor
+* Open up the solution in your favorite editor
 * Buy two new monitors, so that we don't miss the gory glory of the command prompts
 
 You can of course bypass the start a cmd yada yada,  
