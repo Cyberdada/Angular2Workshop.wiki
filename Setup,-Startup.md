@@ -12,6 +12,7 @@ Install nodejs -Latest and greatest. We will not be using Node itself, but we wi
 [https://nodejs.org/en/](https://nodejs.org/en/)  
 
 If you want to you can try a small hello world before cloning the repository from github. 
+If not, then jump directly to [cloning the repo](#clone-the-repo-and-get-it-on)
 
 ## Hello worldy
 This is a light variation of <https://angular.io/resources/live-examples/quickstart/ts/plnkr.html>  
