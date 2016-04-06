@@ -368,7 +368,11 @@ export class RoomComponent implements OnInit {
         var finalExits = Array<any>();
         for(var key in this.userForm.value.exits) {
             if(this.userForm.value.exits[key] != "0" && key != undefined) { 
-                 finalExits.push({"name":key,"leadsToRoomId" :this.userForm.value.exits[key] });
+                 finalExits.push(
+                 {
+                  "name" : key,
+                  "leadsToRoomId" : this.userForm.value.exits[key] 
+                  });
             }
         }
         
@@ -438,9 +442,10 @@ export class ServerService {
 xxxx is of course something else, mail me if you want to test it. :) 
 
 I basically copied validation service and message service  
-from  
+from <http://plnkr.co/edit/6RkM0eRftf3KQpoDCktz?p=preview> 
 and added this to validation service 
 
+```typescript
     static emptyOrHttpImage(control:any) {    
         if (control.value.match('')) {
             return null;
