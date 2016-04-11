@@ -233,14 +233,30 @@ I have tried to use Sublime, Visual Studio and Visual Studio Code. Of these I li
 
 * Ctrl + P to quickly switch between files
 
-* hide js files.
+* hide js files.  
+
 For TypeScript, you can exclude generated JavaScript for TypeScript files with: 
 ```
 "**/*.js": {"when": "$(basename).ts"}
 ```
-This should go to the files.exlude part  
 
 This pattern will match on any JavaScript file ( ** / * .js) but only if a sibling TypeScript file with the same name is present. The file explorer will no longer show derived resources for JavaScript if they are compiled to the same location. Configure this with the files.exclude setting in your workspace settings (**File > Preferences > Workspace Settings**).
+
+This should go to the files.exlude part of settings.json  
+my settings.json now looks like this:  
+
+```json 
+{
+"files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/*.js": {"when": "$(basename).ts"},
+    "**/*.js.map": true
+}    
+}
+```  
+
+I also hide all js.map files.  
 
 ## Angular cli and Angular 2 Seed
 [angular cli](https://github.com/angular/angular-cli#usage)
