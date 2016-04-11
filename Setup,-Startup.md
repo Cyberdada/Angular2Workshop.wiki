@@ -17,7 +17,7 @@ If not, then jump directly to [cloning the repo](#clone-the-repo-and-get-it-on)
 ## Hello worldy
 This is a light variation of <https://angular.io/resources/live-examples/quickstart/ts/plnkr.html>  
 If you want to try this one before diving into the project, go ahead, create a directory and save the following files in it. 
-you need to keep this directory structure
+You need to keep this directory structure:
 
 ```
 app.html   
@@ -154,24 +154,26 @@ export class AppComponent {
 	  <ul>
 	     <li *ngFor="#name of avengers #ix=index">
 	        {{ name }} nr {{(ix+1) *5}}
-               <div *ngIf="ix===2">
+               <div *ngIf="ix===1">
                   {{name}} is my favorite
-               </div>>
+               </div>
 	     </li>
 	  </ul>
 	`
 
 Whats new here is the for loop starts with
  
-1) *ngFor 
+*ngFor 
 
-2) to loop the items you type
+To loop the items you type
 **#name** **of** avengers
 
 \#name is called inline template variable
 \#ix is set to the index of the loop.  
 
+notice that **name** in the for loop refers to the inline variable, while **name** in the first line refers to the property called name.   
 
+we also get to meet *ngIf. ngIf and ngFor are inbuilt directives.
 
 ##Clone the Repo and get it on
 
