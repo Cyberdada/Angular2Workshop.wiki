@@ -201,9 +201,18 @@ if not, type
 It seems that every installation of tsc adds a line to the Path system variable and if you have installed it previously you could have another installation lurking. If so, you need to edit the path so it' pointing to the tsc compiler you just installed, it should be in %user%\AppData\Roaming (on windows.)  
 
 What we want is for the typescript compiler to keep watching our repo and compile TS files as soon as we save them, 
-to do that, in the application folder type tsc -w   
+to do that, open a command window in the application folder and  type tsc -w   
 w means watch. Now we are in REPL heaven. 
 
+## Lite-Server
+we need a web server in order to get a decent workflow. We are going to use John Papas lite-server. Lite-Server was also a part of the stuff installed via package.json, but we want to be able to access it everywhere. In the command window type:  
+
+`npm install -g typescript`
+
+after that you can now type  
+`lite-server`  
+
+on the command line, and the webserver will start serving from the folder you are located in.
 
 ##Editors
 I have tried to use Sublime, Visual Studio and Visual Studio Code. Of these I like Visual Studio Code best, because I do not have to install any special packages for Typescript to make it work. (Sublime lovers, correct me if I am wrong.) I find the normal Visual Studio to be too heavy, it's constantly nagging me about the license, and it's easier to get lost there than in Visual Studio Code.  Jet Brains Web Storm looks great, but I haven't tried it. (It has syntax highlighting of the HTML template when it's inline. That is one feature I would like to have in Visual Studio Code.)
@@ -241,7 +250,7 @@ There is also a seed project <https://github.com/mgechev/angular2-seed>
 * Start a cmd, type tsc -w
 * Start a new cmd , type lite-server
 * Open up the solution in your favorite editor
-* Buy two new monitors, so that we don't miss the gory glory of the command prompts
+* Buy two new monitors, so that we don't miss the gory glory of the command prompts :)
 
 You can of course bypass the start a cmd yada yada,  
 I just like to manually open cmd windows and type :) 
