@@ -182,10 +182,12 @@ type
 `npm install`
 
 The package manager will now chew through the file called package.json, It has all the dependencies you need.
-If there are any problems, a proxy setting is probably needed.
+If there are any problems, a proxy setting is probably needed.  
 
+After this you should have a Typescript compiler installed, however it is only installed locally. To install Typescript globally so that it can be used on the command prompt type this:
 
-After this you should have a Typescript compiler installed. 
+`npm install -g typescript`  
+
 Let's try it out and verify...
 
 `tsc -v`
