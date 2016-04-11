@@ -121,7 +121,7 @@ Awesomeness! You will notice that the page says connected to browser sync, which
 To reach Nirvana we would like it to reload when we change the code :) We are getting close.
 
 These little applications are compiled via a Typescript compiler 
-referenced in the html:  
+referenced in the html.  
 
 <script src="https://npmcdn.com/typescript@1.8.9/lib/typescript.js"></script>
 
@@ -154,6 +154,9 @@ export class AppComponent {
 	  <ul>
 	     <li *ngFor="#name of avengers #ix=index">
 	        {{ name }} nr {{(ix+1) *5}}
+               <div *ngIf="ix===2">
+                  {{name}} is my favorite
+               </div>>
 	     </li>
 	  </ul>
 	`
