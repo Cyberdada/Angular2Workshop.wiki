@@ -210,11 +210,12 @@ to do that, open a command window in the application folder and  type tsc -w
 w means watch. Now we are in REPL heaven. 
 
 ## Lite-Server
-We need a web server in order to serve th3e files. We are going to use John Papas lite-server. Lite-Server was also a part of the stuff installed via package.json, but we want to be able to access it everywhere. If you skipped the hello world examplem then type this in the command window:  
+We need a web server in order to serve the files. We are going to use John Papas lite-server. Lite-Server was also a part of the stuff installed via package.json, but we want to be able to access it everywhere. If you skipped the hello world example then type this in the command window:  
 
 `npm install -g typescript`
 
 after that you can now type  
+
 `lite-server`  
 
 on the command line, and the webserver will start serving from the folder you are located in.
