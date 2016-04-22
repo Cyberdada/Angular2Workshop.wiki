@@ -281,6 +281,12 @@ I just like to manually open cmd windows and type :)
 Compare the package.json file supplied with Project 1 with the Package.json file shown in 
 <https://angular.io/docs/ts/latest/quickstart.html>    
 
-If you want to recreate the script macic shown there, go ahead and copy the scripts section and add the concurrently dependency, then type npm install 
-after that, you only have to type npm start 
+If you want to recreate the script macic shown there, go ahead and copy the scripts section and add the concurrently dependency, then type 
+```
+npm install 
+```  
+after that, you only have to type 
+```
+npm start 
+```
 You have to keep an eye on the lite-server command window though, because it sometimes stops unexpectedly.
