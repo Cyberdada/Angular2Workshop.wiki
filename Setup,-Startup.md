@@ -27,7 +27,8 @@ app
 ```
 otherwise it will not work. 
 
-app.component.ts
+**app.component.ts**
+
 ```Typescript
 import {Component} from 'angular2/core';
 
@@ -44,7 +45,8 @@ import {Component} from 'angular2/core';
 }
 
 ```
-main.ts
+
+**main.ts**
 
 ```Typescript
 import {bootstrap}    from 'angular2/platform/browser';
@@ -56,7 +58,7 @@ bootstrap(AppComponent);
 
 @Component is an annotation that the AppComponent class will be annotated with.
 
-app.html
+**app.html**
 ```html
  <html>
       <head>
