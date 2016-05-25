@@ -16,11 +16,14 @@ If not, then jump directly to [cloning the repo](#clone-the-repo-and-get-it-on)
 
 ## Hello worldy
 This is a light variation of <https://angular.io/resources/live-examples/quickstart/ts/plnkr.html>  
-If you want to try this one before diving into the project, go ahead, create a directory and save the following files in it. 
+If you want to try this one before diving into the project, go ahead, create a directory and save the following files in it. Copy the code from plunkers tsconfig.json and system.config.js into your own files.
 You need to keep this directory structure:
 
+
 ```
-app.html   
+system.config.js
+tsconfig.json
+index.html   
 app  
 --app.component.ts  
 --main.ts  
@@ -58,30 +61,25 @@ bootstrap(AppComponent);
 
 @Component is an annotation that the AppComponent class will be annotated with.
 
-**app.html**
+**index.html**
 ```html
  <html>
       <head>
         <title>Angular 2 Quickstart</title>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.35.0/es6-shim.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/systemjs/0.19.20/system-polyfills.js"></script>
-    <script src="https://npmcdn.com/angular2@2.0.0-beta.12/es6/dev/src/testing/shims_for_IE.js"></script>   
+    <!-- 1. Load libraries -->
+     <!-- Polyfill(s) for older browsers -->
+    <script src="https://npmcdn.com/core-js/client/shim.min.js"></script>
 
-    <script src="https://code.angularjs.org/2.0.0-beta.12/angular2-polyfills.js"></script>
-    <script src="https://code.angularjs.org/tools/system.js"></script>
-    <script src="https://npmcdn.com/typescript@1.8.9/lib/typescript.js"></script>
-    <script src="https://code.angularjs.org/2.0.0-beta.12/Rx.js"></script>
-    <script src="https://code.angularjs.org/2.0.0-beta.12/angular2.dev.js"></script>
+    <script src="https://npmcdn.com/zone.js@0.6.12?main=browser"></script>
+    <script src="https://npmcdn.com/reflect-metadata@0.1.3"></script>
+    <script src="https://npmcdn.com/systemjs@0.19.27/dist/system.src.js"></script>
+
 
     <!-- 2. Configure SystemJS -->
+      <!-- 2. Configure SystemJS -->
+    <script src="systemjs.config.js"></script>
     <script>
-      System.config({
-        transpiler: 'typescript', 
-        typescriptOptions: { emitDecoratorMetadata: true }, 
-        packages: {'app': {defaultExtension: 'ts'}} 
-      });
-      System.import('app/main')
-            .then(null, console.error.bind(console));
+      System.import('app').catch(function(err){ console.error(err); });
     </script>
   </head>
 
@@ -101,7 +99,7 @@ lets install lite-server via npm
 npm install lite-server -g  
 ```
 
-open the directory where you saved app.html
+open the directory where you saved index.html
 type 
 ```
 lite-server
@@ -116,7 +114,7 @@ Cannot GET /
 Cool ? 
 Nope. Ok add to the path, make it look like this:   
 ```
-http://localhost:3000/app.html
+http://localhost:3000/index.html
 ```
 
 Awesomeness! You will notice that the page says connected to browser sync, which means that any time you change the HTML the file will reload. (I am old school, so I always press F5 a couple of times too, just in case...)  
