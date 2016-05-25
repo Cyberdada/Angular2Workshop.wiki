@@ -30,7 +30,7 @@ otherwise it will not work.
 **app.component.ts**
 
 ```Typescript
-import {Component} from 'angular2/core';
+import {Component} from '@angular/core';
 
 // Annotation section
 @Component({
@@ -49,7 +49,7 @@ import {Component} from 'angular2/core';
 **main.ts**
 
 ```Typescript
-import {bootstrap}    from 'angular2/platform/browser';
+import {bootstrap}    from '@angular/platform/browser';
 import {AppComponent} from './app.component';
 
 bootstrap(AppComponent);
