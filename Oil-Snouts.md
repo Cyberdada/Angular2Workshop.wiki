@@ -6,7 +6,7 @@ hangman.component.ts
 
 
 ```Typescript
-import {Component, OnInit} from 'angular2/core';
+import {Component, OnInit} from '@angular/core';
 import { WordService } from './word.service';
 
 enum gameState { 
@@ -149,7 +149,7 @@ App.Component.ts
 --------------------------------------  
 
 ```Typescript
-import {Component, OnInit} from 'angular2/core';
+import {Component, OnInit} from '@angular/core';
 
 import {LoginComponent} from './login.component';
 import {HangmanComponent} from './hangman.component';
@@ -238,7 +238,7 @@ main.ts
 
 
 ```Typescript
-import {bootstrap} from 'angular2/platform/browser';
+import {bootstrap} from '@angular/platform-browser-dynamic';
 import {ServerService} from './server.service';
 
 import 'rxjs/Rx'
@@ -304,8 +304,8 @@ room.component.ts
 -------------------------------------- 
 
 ```typescript
-import {Component, OnInit} from 'angular2/core';
-import { FormBuilder, Validators} from 'angular2/common';
+import {Component, OnInit} from '@angular/core';
+import { FormBuilder, Validators} from '@angular/common';
 
 import {RoomService} from './room.service';
 import {ControlMessages} from './control-messages.component';
@@ -394,8 +394,8 @@ room.service.ts
 -------------------------------------- 
 
 ```typescript
-import {Injectable} from 'angular2/core';
-import {Http, Headers} from 'angular2/http';
+import {Injectable} from '@angular/core';
+import {Http, Headers} from '@angular/http';
 import {ServerService} from './server.service';
 
 
@@ -425,7 +425,7 @@ server.service.ts
 
 ```typescript
 
-import {Injectable} from 'angular2/core';
+import {Injectable} from '@angular/core';
 
 
 @Injectable()
