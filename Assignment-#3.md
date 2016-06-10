@@ -17,8 +17,8 @@ I want it YESTERDAY  :8ball:
 
 
 ***  
+<img src="http://images.hellogiggles.com/uploads/2015/04/27/stressed-out-panicked-kitten-500x375c.jpg" height="250px">
 
-<img src="http://s3-us-west-2.amazonaws.com/images.hellogiggles.com/uploads/2015/04/27/stressed-out-panicked-kitten-500x375c.jpg" height="250px" />  
 
 The CIO went apeshit...
 This is never going to work out, the API is of questionable quality, and we are getting closer to FUBAR territory...
