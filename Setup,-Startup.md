@@ -52,7 +52,7 @@ import {Component} from '@angular/core';
 **main.ts**
 
 ```Typescript
-import {bootstrap}    from '@angular/platform/browser';
+import {bootstrap}    from '@angular/platform-browser-dynamic';
 import {AppComponent} from './app.component';
 
 bootstrap(AppComponent);
