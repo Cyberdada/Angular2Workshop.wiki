@@ -45,7 +45,8 @@ built in directives such as
 
 Ok lets open up the project 
 
-
+and btw if you have never played hangman...
+<https://en.wikipedia.org/wiki/Hangman_(game)>
 ***
 
   
