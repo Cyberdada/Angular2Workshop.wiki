@@ -152,7 +152,7 @@ export class AppComponent {
 	  	  <p>My name: {{ name }}</p>
 	  <p>Friends:</p>
 	  <ul>
-	     <li *ngFor="#name of avengers #ix=index">
+	     <li *ngFor="let name of avengers let ix=index">
 	        {{ name }} nr {{(ix+1) *5}}
                <div *ngIf="ix===1">
                   {{name}} is my favorite
@@ -168,8 +168,8 @@ Whats new here is the for loop starts with
 To loop the items you type
 **#name** **of** avengers
 
-\#name is called inline template variable
-\#ix is set to the index of the loop.  
+\name is called inline template variable
+\ix is set to the index of the loop.  
 
 notice that **name** in the for loop refers to the inline variable, while **name** in the first line refers to the property called name.   
 
