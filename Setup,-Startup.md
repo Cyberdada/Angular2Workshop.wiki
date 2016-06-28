@@ -123,7 +123,7 @@ To reach Nirvana we would like it to reload when we change the code :) We are ge
 These little applications are compiled via a Typescript compiler 
 referenced in the html.  
 
-<script src="https://npmcdn.com/typescript@1.8.9/lib/typescript.js"></script>
+<script src="https://npmcdn.com/typescript@1.8.10/lib/typescript.js"></script>
 
 This is ok for a small app, but for the big application we are going to build we want everything installed locally, 
 so that we can reach Nivea.  
@@ -198,7 +198,7 @@ Let's try it out and verify...
 `tsc -v`
 
 should give you 
-Version 1.8.9 
+Version 1.8.10
 
 if not, type 
 `where tsc`
