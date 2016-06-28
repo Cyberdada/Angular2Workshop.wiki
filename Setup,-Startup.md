@@ -16,12 +16,12 @@ If not, then jump directly to [cloning the repo](#clone-the-repo-and-get-it-on)
 
 ## Hello worldy
 This is a light variation of <https://angular.io/resources/live-examples/quickstart/ts/plnkr.html>  
-If you want to try this one before diving into the project, go ahead, create a directory and save the following files in it. Copy the code from plunkers tsconfig.json and system.config.js into your own files.
+If you want to try this one before diving into the project, go ahead, create a directory and save the following files in it. Copy the code from plunkers tsconfig.json and systemjs.config.js into your own files.
 You need to keep this directory structure:
 
 
 ```
-system.config.js
+systemjs.config.js
 tsconfig.json
 index.html   
 app  
