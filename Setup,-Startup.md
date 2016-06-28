@@ -279,7 +279,7 @@ I just like to manually open cmd windows and type :)
 Compare the package.json file supplied with Project 1 with the Package.json file shown in 
 <https://angular.io/docs/ts/latest/quickstart.html>    
 
-If you want to recreate the script macic shown there, go ahead and copy the scripts section from the package.json file and add the concurrently devDependency, then type 
+If you want to recreate the script magic shown there, go ahead and copy the scripts section from the package.json file and add the concurrently devDependency, then type 
 ```
 npm install 
 ```  
