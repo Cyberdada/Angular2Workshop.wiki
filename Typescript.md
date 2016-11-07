@@ -5,6 +5,9 @@ TypeScript related stuff that is good to know.
 
 <http://www.typescriptlang.org/docs/tutorial.html>
 
+A nice deep dive:
+<https://www.gitbook.com/book/basarat/typescript/details>
+
 ### Some acronyms spelled out
 
 Javascript = Ecmascript
